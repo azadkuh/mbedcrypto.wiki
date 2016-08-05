@@ -1,11 +1,9 @@
-following algorithms are included in `mbedcrypto` in *default build* (see
- [samples](#usage)):
-
-- **binary/text conversions**: see [samples](#text-binary-conversion)
+following algorithms are included in `mbedcrypto` in *default build*:
+- **binary/text conversions**:
   - `hex`
   - `base64`
 
-- **hashes (message digest)**: see [samples](#hashes)
+- **hashes (message digest)**:
   - `md5`
   - `sha1`
   - `sha224` / `sha256`
@@ -13,7 +11,7 @@ following algorithms are included in `mbedcrypto` in *default build* (see
   - `hmac`
   - optional hashes: `ripemd160`, `md4`, `md2` (deprecated)
 
-- **ciphers (symmetric)**: see [samples](#ciphers)
+- **ciphers (symmetric)**:
   - `aes` (128, 192, 256 bits) and `aes-ni` (hardware accelerated)
   - `des` and `3des` (triple-des)
   - optional ciphers: `blowfish`, `camellia` and `arc4`
@@ -33,11 +31,11 @@ following algorithms are included in `mbedcrypto` in *default build* (see
   - *zeros and length*
   - *zeros*
 
-- **random byte generator**: see [samples](#random-byte-generator)
+- **random byte generator**:
   - `ctr_drbg` counter mode deterministic random byte generator based on
    `aes-256` [NIST SP 800-90](https://en.wikipedia.org/wiki/NIST_SP_800-90A)
 
-- **pki (asymmetric)**: public key infrastructure, see [samples](#pks)
+- **pki (asymmetric)**: public key infrastructure:
   - `rsa`
   - `pem` and `der` key formats (ASN.1)
   - optional pks: `eckey` elliptic curve, `eckey_dh` elliptic key
