@@ -1,5 +1,3 @@
-# supported algorithms
-
 following algorithms are included in `mbedcrypto` in *default build* (see
  [samples](#usage)):
 
