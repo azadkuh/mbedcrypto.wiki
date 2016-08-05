@@ -24,5 +24,5 @@ system at runtime and ... the execution time may differs a lot. so use them
 efficiently.
 
 
-see [rnd_generator.hpp](https://github.com/azadkuh/mbedcrypto/blob/master/.gitignore/include/mbedcrypto/rnd_generator.hpp)
+see [rnd_generator.hpp](https://github.com/azadkuh/mbedcrypto/blob/master/include/mbedcrypto/rnd_generator.hpp)
 
