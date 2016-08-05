@@ -10,6 +10,8 @@ fmt::print("{}: block size: {} [bytes]\n"
            cipher::key_bitlen(algorithm));
 ```
 
+----
+
 If a cipher block mode allows, the `cipher` class automatically breaks input
 data into **chunks** (`cipher::block_size()`) and frees the user from
 breaking/merging of input/output data:
@@ -55,6 +57,8 @@ QObject::connect(&sok, &QTcpSocket::readyRead, [this]() {
 });
 ```
 
+----
+
 to use [authenticated encryption with associated data (aka
 aead)](https://en.wikipedia.org/wiki/Authenticated_encryption):
 ```cpp
@@ -82,6 +86,7 @@ auto decr = cipher::decrypt_aead(
   REQUIRE( std::get<1>(decr) == source_plain_data );
 ```
 
+----
 
 to reuse `cipher` object:
 ```cpp
