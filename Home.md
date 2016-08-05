@@ -18,7 +18,7 @@ support `QByteArray` through the api.
  it can be easily embedded into your service or application.
 - *easy to use*: although cryptography is
  complex and complicated, `mbedcrypto` hides most of the complexities, tries to
- be easy to use and hard to misuse. see [samples](#usage)
+ be easy to use and hard to misuse.
 - *portable*: needs an standard `c++14` compiler and compliant `stl`,
  compiled and tested by:
   - `g++ 5.x+ / 6+` under `linux`
@@ -31,8 +31,9 @@ support `QByteArray` through the api.
   - [catch](https://github.com/philsquared/Catch): only for unit testing.
   - `cmake` for building the library and the unit test app.
 - *high+low level*: both high level (c++ objects / exception) and low level (c
- pointer / error code) functions are available. see [samples](#usage)
+ pointer / error code) functions are available.
 - *highly configurable*: to add or remove the algorithms, simply change `cmake`
- build options. see [build options](#build-options)
+ build options. see [setup and build options]
+ (https://github.com/azadkuh/mbedcrypto/wiki/setup-and-build)
 - *optional suppport for Qt5*: optional support for **Qt5**'s `QByteArray` is also
 available.
